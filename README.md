@@ -1,13 +1,15 @@
-# 🏗 Optimization Project Template
-**Research Focus:** Structural Optimization & Computational Mechanics
+# 🏗 Topology Optimization using SIMP with the MMA Solver
+**Research Focus:** Topology Optimization using SIMP & MMA
 
 ## 📋 Project Overview
-*Enter a brief description of the objective function, constraints, and the optimization algorithm used (e.g., SLP, GA, Beso).*
+Solve the Topology Optimization formulation using SIMP and implementing the Svanberg MMA
+
+## 📋 Literature
+(2009) Christensen & Klarbring - An Introduction to Structural Optimization
+(1987) Svanberg - The Method of Moving Asymptotes - a new method for structural optimization
 
 ## ⚙️ Technical Stack
-* **Language/Version:** (e.g., C++ 17, MATLAB R2024a)
-* **Libraries/Solvers:** (e.g., Eigen, IPOPT, Gurobi)
-* **Compiler:** (e.g., GCC, MSVC)
+* **Language/Version:** (MATLAB)
 
 ## 📁 Directory Structure
 * `/src`: Main solver and source code.
@@ -17,4 +19,3 @@
 
 ## 🚀 Execution Instructions
 1. Navigate to `/src`.
-2. Run the main command: `[Enter command here]`
